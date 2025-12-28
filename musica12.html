@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Arcane - Enemy (Imagine dragons & JID)</title>
+
+    <style>
+#partitura {
+    background: #2e3042;               
+    padding: 20px;                      
+    border-radius: 12px;                 
+    box-shadow: 0 0 15px rgba(0,0,0,0.35); 
+    width: fit-content;                  
+    margin: 20px auto;               
+    font-size: 18px;                    
+    line-height: 28px;                 
+    color: white;
+}
+
+        body {
+            background-color: #2A2D3A; /* COR DO FUNDO */
+            color: white;              /* cor do texto */
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        #container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        #partitura {
+            white-space: pre-wrap; /* mantém quebras e espaçamento */
+            font-size: 22px;
+            line-height: 32px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #0970ed;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+    <script>
+        function copiarTexto() {
+            let texto = document.getElementById("partitura").innerText;
+            navigator.clipboard.writeText(texto).then(() => {
+            });
+        }
+    </script>
+
+</head>
+<style>
+    .music-image-box {
+        position: absolute;
+        top: 140px;
+        right: 80px;
+        z-index: 10;
+    }
+
+    .music-image-box img {
+        width: 260px;      /* diminui a imagem */
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+</style>
+
+
+<body>
+    <button onclick="window.location.href='../index.html'" class="voltar">
+     Voltar
+</button>
+
+    <div id="container">
+        <h1>Arcane - Enemy (Imagine dragons & JID)</h1>
+
+        <!-- BOTÃO DE COPIAR -->
+        <button onclick="copiarTexto()">Copiar texto</button>
+
+        <!-- SUA PARTITURA AQUI -->
+        <div id="partitura">8 0 e 0 8 6 8 0 e 0 8 6 8 0 e 0 8 6 8 0 e 0 8 % 7 0 W 0 7 % 7 0 W 0 7 % 7 0 W 0 7 % 7 0 W 0 7
+[0t] 8 0 e 0 8 t 8 0 8 0 8 6 8 0 e 0 8 6 8 0 e 0 8 [0r] 7 0 W 0 7 r 7 0 7 0 7 % 7 0 W 0 W 0 r W r u
+[6s] [80] [6s] [80] [6s] [80s] [6p] [80] 6 [80] [6p] [80p] [6s] [80] [6s] [80] [6s] [80s] [6p] [80] 6 [80] [6p] [80p] [3a] [70] [%a] [70] [%a] [70a] [%O] [70] % [70] [%O] [O70] [%a] [70] [%a] [70] [%a] [70a] [%O] [70] % [70] [%u] [70u]
+[4s] [8q] [4s] [8q] [4s] [8qs] [4p] [8q] 4 [8q] [4p] [8q] [4s] [8q] [4s] [8q] [4s] [8qs] [4p] [8q] 4 [8q] [4p] [8qp] [3a] [70] [%a] [70] [%a] [70a] [%O] [70] % [70] [%O] [O70] [%a] [70] [%a] [70] [%a] [70a] [%O] [70] % [70] % [70]
+[4psgj] 8 [qpsh] 8 [4psg] 8 [qs] [8f] 3 7 0 [O7ad] 3 7 0 [7j] [4psgj] 8 [qpsh] 8 [4psg] 8 [qs] [8f]
+3 7 0 [OH3af] [%370] [4euip] d f d s [4p] [ip] [O3ud] s d s d s d s d s [3j]
+[4euip] d f d s [4p] [ip] [O3ud] s d s d s j 3 p p p s [4t] 6 [8e] q [6t] 8 q e [8t] q e [ts] [qs] [es] [ts] i
+[3r] % [W7] 0 [%r] 7 0 W 7 0 W [rp] [0p] [Wp] [rs] u [4t] 6 [8e] q [6t] 8 q e [8t] q e [ts] [qs] [es] [ts] i [3r] % [W7] 0 [Wr] r u O a</div>
+    </div>
+</body>
+</html>

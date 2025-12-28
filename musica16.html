@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Day One (Interstellar)</title>
+
+    <style>
+#partitura {
+    background: #2e3042;               
+    padding: 20px;                      
+    border-radius: 12px;                 
+    box-shadow: 0 0 15px rgba(0,0,0,0.35); 
+    width: fit-content;                  
+    margin: 20px auto;               
+    font-size: 18px;                    
+    line-height: 28px;                 
+    color: white;
+}
+
+        body {
+            background-color: #2A2D3A; /* COR DO FUNDO */
+            color: white;              /* cor do texto */
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        #container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        #partitura {
+            white-space: pre-wrap; /* mantém quebras e espaçamento */
+            font-size: 22px;
+            line-height: 32px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #0970ed;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+    <script>
+        function copiarTexto() {
+            let texto = document.getElementById("partitura").innerText;
+            navigator.clipboard.writeText(texto).then(() => {
+            });
+        }
+    </script>
+
+</head>
+<style>
+    .music-image-box {
+        position: absolute;
+        top: 140px;
+        right: 80px;
+        z-index: 10;
+    }
+
+    .music-image-box img {
+        width: 260px;      /* diminui a imagem */
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+</style>
+
+
+<body>
+    <button onclick="window.location.href='../index.html'" class="voltar">
+     Voltar
+</button>
+
+    <div id="container">
+        <h1>Day One (Interstellar)</h1>
+
+        <!-- BOTÃO DE COPIAR -->
+        <button onclick="copiarTexto()">Copiar texto</button>
+
+        <!-- SUA PARTITURA AQUI -->
+        <div id="partitura">u|u|u|u|u|u|u|u|
+[eup]|u|u|[rua]|u|u|u|u|u|
+[eup]|[rua]|[tus]|[rua]|[eup]|[rua]|[tus]|u|u|
+[rua]|u|u|u|u|u|
+[eup]|u|[uf]|[tus]|u|u|
+[rua]|u|u|u|u|u|
+[eup]|[uf]|[tus]|[rua]|[eup]|[rua]|[tus]|u|u|
+[rua]|u|u|u|u|u|
+[eup]|[uf]|[tus]|[rua]|[eup]|[rua]|[tus]|u|u|
+[yud]|u|u|[uf]|u|u|
+[eup] a [us] a [up] s
+[rua] p [uo] p [ua] o [ua] p [uo] p [ua] o
+[eup] s [rua] d [tus] p [rua] o
+[eup] s [rua] d [tus] d [us] a [up] s
+[rua] p [uo] p [ua] o [ua] p [uo] f [ua] o
+[eup] a [us] a [uf] a [tus] d [us] a [up] s
+[rua] p [uo] p [ua] o [ua] p [uo] f [ua] o
+[eup] s [uf] a [tus] p [rua] o
+[eup] s [rua] d [tus] a [up] a [us] p
+[yud] s [ua] s [ud] a
+[uf]|[uf]|[uf]|[uf]|[uf]|[uf]|[uf]|[uf]|
+[qup]|[uf]|u|[up]|[uf]|u|
+[wua]|[uf]|u|[ua]|[uf]|u|
+[eus]|[uf]|u|[us]|[uf]|u|
+[wud]|[uf]|u|[ud]|[uf]|[ua]|
+[4qup] f [uf] f u f [up] f [uf] f u f
+[5wua] f [uf] f u f [ua] f [uf] f u f
+[6eus] f [uf] f u f [us] f [uf] f u f
+[5wud] f [uf] f u f [ud] f [uf] f u f
+[4pj]|[fx]||[pj]|[fx]||
+[5ak]|[fx]||[ak]|[fx]||
+[6sl]|[fx]||[sl]|[fx]||
+[5dz]|[fx]||[dz]|[fx]|a|
+[4e]|f||e|f||
+[5r]|f||r|f||
+[6t]|f||t|f||
+[5y]|f||y|f|a|[3uf]</div>
+    </div>
+</body>
+</html>

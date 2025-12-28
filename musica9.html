@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Golden Hour - JVKE</title>
+
+    <style>
+#partitura {
+    background: #2e3042;               
+    padding: 20px;                      
+    border-radius: 12px;                 
+    box-shadow: 0 0 15px rgba(0,0,0,0.35); 
+    width: fit-content;                  
+    margin: 20px auto;               
+    font-size: 18px;                    
+    line-height: 28px;                 
+    color: white;
+}
+
+        body {
+            background-color: #2A2D3A; /* COR DO FUNDO */
+            color: white;              /* cor do texto */
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        #container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        #partitura {
+            white-space: pre-wrap; /* mantém quebras e espaçamento */
+            font-size: 22px;
+            line-height: 32px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #0970ed;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+    <script>
+        function copiarTexto() {
+            let texto = document.getElementById("partitura").innerText;
+            navigator.clipboard.writeText(texto).then(() => {
+            });
+        }
+    </script>
+
+</head>
+<style>
+    .music-image-box {
+        position: absolute;
+        top: 140px;
+        right: 80px;
+        z-index: 10;
+    }
+
+    .music-image-box img {
+        width: 260px;      /* diminui a imagem */
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+</style>
+
+
+<body>
+    <button onclick="window.location.href='../index.html'" class="voltar">
+     Voltar
+</button>
+
+    <div id="container">
+        <h1>Golden Hour - JVKE</h1>
+
+        <!-- BOTÃO DE COPIAR -->
+        <button onclick="copiarTexto()">Copiar texto</button>
+
+        <!-- SUA PARTITURA AQUI -->
+        <div id="partitura">[qid] [ef] [th] [ej] [th] [ef] [qd] [ef] [th] j e h t f e
+[qd] [ef] [th] [ej] [th] [ef] [qd] [ef] [th] [ej] [th] [ef]
+[0d] [wf] [rh] [wj] h r f w d 0 f w [rh] [wj] [rh] [wf]
+[0d] [wf] [rh] j [rh] [wf] [(d] [wf] [rh] [whj] [rh] w f
+[9s] [qid] [eg] h [eg] d [9s] [qd] [epg] [ih] [eg] d
+[9s] [qd] [epg] [ih] [eg] i d [9s] [qd] [eg] [ih] g e d
+[8a] [0s] [wd] [0f] [wd] [0s] [8a] [0s] [wd] [0f] d [0s]
+[8u] u u y t u o u
+[4p] p a s
+4 p s
+[3a] p o o u
+[0wra] p o [(Ywra] p o
+o [9qe] i
+[9qe] t o q [ig] u
+[W0ru] p
+[W0rs] [W0rd] p s
+[4f] 8 q e q 8
+4 8 q e q 8
+[4tup] 8 q [eua] t i q 8 O s
+[4h] 8 q [WOsg] q 8
+[1oaf] 5 8 0 8 5
+1 5 8 0 [8p] [5s] [oa]
+1 5 8 [0oa] 8 5 [9p]
+[2is] 6 9 [30oad] 7 0 u p s
+[4f] 8 q 8 q 8 e 8 q 8 q 8
+4 8 q 8 q 8 [ep] 8 q 8 q 8 j
+[4ps] 8 q 8 q 8 [eadk] 8 q 8 q 8 l
+[4tv] 8 W 8 w 8 [Hqigc] 8 q 8 q 8
+[1fhkx] 5 8 5 8 5 0 [5w] 8 [5w] 8 5
+1 [5w] 8 5 8 [5w] 0 5 [8pj] 5 [8s] [5afhk]
+1 5 8 5 8 5 0 5 8 [5w] 8 5 2
+P [9s] [qd] [9f] [qd] s [3P] [0s] [wd] [0f] [wd] [0s]
+[id] [pf] s [pj] h s [pf] x i p [sh] [pj] [sh] [pf]
+[id] [pf] [sh] [pj] [sh] [pf] [id] [pf] s [pj] [sh] [pf]
+d u f o [ah] [oj] [ah] [of] [ux] o [ah] [oj] [ah] [of]
+[ud] [of] [ah] [oj] h [of] [Yd] [of] [ah] j o [ah] [of]
+[ys] [id] [pg] [ih] [pg] [id] [yz] i y [pg] [ih] [pg] [id]
+[ys] [id] [pg] h i p g [id] [yz] i y [pg] [ih] [pg] [id]
+[ta] [us] [od] [uf] [od] [us] [ta] [us] [od] f u [od] s
+[tf] [uf] [of] u [od] [us] t u [of] P [oh] u s f
+[4j] 8 q w e t i [epsj] q [8dk] [6fl]
+4 8 q w e t i t [epj] q [8l] 4 6 [dh]
+[3k] 7 [0j] w [rh] u [oh] [0u] r w [0f] 7 j
+[3k] 7 [0j] w [0h] 7 j [@k] 7 j ( w h ( 7
+[2h] [6g] 9 0 q e y u i p d f
+g f d p [is] y [eh] q [9g] 6 [2f] [of]
+1 5 8 9 0 w 8 0 w t y u
+[Pof] [uf] [yf] t [wd] [0s] 9 8 [5f] 3 [1h] s
+f [4j] 8 q w e t i t [eipsj] q [8dk] [6fl]
+4 8 q w e t i t [el] q [8z] 6 j
+[3k] 7 [0j] w [rh] u [oh] u r w [0f] 7 j
+[3k] 7 [0k] w [0k] 7 [@l] 7 [(h] w [(h] 7
+2 [6g] [9i] [qo] [9i] [6y] [2t] [6y] [9i] [qo] [9i] [69y]
+[2t] [6y] [9i] o q [9tsl] 6 [2oh] 6 [9ig] q [9uf] 6
+[30uf] [7a] [0O] [Wu] [0O] [7a] j [3p] f 7 [0s] W [0s] [7f]
+[3s] [7H] [0f] [Ws] [0f] [7H] [H3dk]
+[4fj] h [8j] [qh] [ef] [tid] [ef] [qh] [8j] [6h] [4f]
+[4d] [4f] [4h] [48j] [qh] [ef] [tid] [ef] q h [8j] [6h] f
+[4pj] f s [8p] [qs] [ef] [tiak] [eph] [qf] [8a] 6 [4h]
+[4hv] l H [8h] [qH] [Wl] [gc] [ti] [WHl] [qH] [48qg] [%H] [4l]
+[18fhkx] [8d] [5f] [8d] [0s] [wta] [0s] [8d] f 5 [3d] s 1 a
+[18] s [18d] [5f] [8d] [0s] [wta] 0 [8pj] 5 [3sl] [1afhk]
+1 [1d] f 5 [8od] 0 s [wtak] [0h] [8f] [5a] [3f] [1h]
+[2sl] j [9g] [6s] [29g] j [3dz] k [0h] [7d] 3 h k
+[4fjx] h [8j] [qh] [ef] [tid] [ef] [qh] [8j] [6h] [4f]
+[4d] f 4 h [8j] [qh] [4ef] [tid] f e h q [8j] [6h] [4f]
+[4pj] f s [8p] [qs] [ef] [tiak] [eh] f [8a] [6f] h
+[48hv] l H 4 [8h] [qH] [Wl] [4tgc] [Wlc] [qH] [8g] [%H] [4l]
+[18fhkx] [8d] [5f] [8d] [0s] [wta] [0s] [8d] [5f] d 3 [1s]
+[18a] s [18d] [5f] [8od] [0s] [wta] 0 [18pj] 5 [3s] [1afh]
+[18] [1d] f 5 d 8 0 s [wta] [0s] [8d] [5f] [3d] [18sf]
+[29P] s [qid] f [id] [9s] [3P] s [0d] f d s
+f [qetux] s l
+p j
+[0wf] [ryx] a k o
+h (
+[wE] [yz] P J
+p j i g [qi] [ed]
+[tz] [PJ] p
+j 8 ( w
+[El] o h
+s l D Z
+9 [Qe] [tG] j z G
+j l z C z
+b</div>
+    </div>
+</body>
+</html>

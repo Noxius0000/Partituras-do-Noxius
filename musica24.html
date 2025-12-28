@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Spooky Scary Skeleton</title>
+
+    <style>
+#partitura {
+    background: #2e3042;               
+    padding: 20px;                      
+    border-radius: 12px;                 
+    box-shadow: 0 0 15px rgba(0,0,0,0.35); 
+    width: fit-content;                  
+    margin: 20px auto;               
+    font-size: 18px;                    
+    line-height: 28px;                 
+    color: white;
+}
+
+        body {
+            background-color: #2A2D3A; /* COR DO FUNDO */
+            color: white;              /* cor do texto */
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        #container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        #partitura {
+            white-space: pre-wrap; /* mantém quebras e espaçamento */
+            font-size: 22px;
+            line-height: 32px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #0970ed;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+    <script>
+        function copiarTexto() {
+            let texto = document.getElementById("partitura").innerText;
+            navigator.clipboard.writeText(texto).then(() => {
+            });
+        }
+    </script>
+
+</head>
+<style>
+    .music-image-box {
+        position: absolute;
+        top: 140px;
+        right: 80px;
+        z-index: 10;
+    }
+
+    .music-image-box img {
+        width: 260px;      /* diminui a imagem */
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+</style>
+
+
+<body>
+    <button onclick="window.location.href='../index.html'" class="voltar">
+     Voltar
+</button>
+
+    <div id="container">
+        <h1>Spooky Scary Skeleton</h1>
+
+        <!-- BOTÃO DE COPIAR -->
+        <button onclick="copiarTexto()">Copiar texto</button>
+
+        <!-- SUA PARTITURA AQUI -->
+        <div id="partitura">[4g] h j [68qj] g [3f] G H [%H70] f
+[6l] j l [680j] f j [1f] s f [680j] p s
+[4g] h j [68ql] j g [3a] f H [%70k]
+[6j] [1680f] [30j] [680e] f
+[4gj] [hk] [jl] [68qhk] [gj] [H3f] [Gj] [Hk] [%H70k] [Hf]
+[6lx] [jl] [lx] [680jl] [fj] [jl] [1fj] [sf] [fj] [680ps] j
+[4gj] [hk] [jl] [68qlx] [jl] [gj] [3af] [Hf] [Hk] [%70kx]
+[680efj] [380esf] [680eps]
+[4i] [68qi] [3u] [%70u]
+[6e] [680t] e 1 [680e]
+[4i] i [68q] [3u] [%70u]
+[6e] [1680] [30] [680e]
+[4i] [68qi] [3u] [%70u]
+[6e] [680t] [1e] [680]
+[4t] [68qy] [3r] [%70t]
+[680e] [380e] [680e]
+[4ig] [68qig] [3uf] [%70uf]
+[6ep] [680ts] [ep] 1 [680]
+[4i] [68qi] [3u] [%70u]
+[6e] [1680] [30] [680euf]
+[4ig] [68qig] [3uf] [uf] [%70]
+[6ep] [680ts] [ep] 1 [680e] e
+[4t] [68qy] [3r] [%70t]
+[680e] [380e] [680e]
+[8u] [80wi] [8u] [80wi]
+[7o] [79wp] o 7 [79wi]
+[6u] [680i] [6u] [680y] t
+4 [%8q] 4 [%8q] [@t]
+[2y] [Q69u] [2y] [Q69u]
+i [^9qo] i [^9q] t
+y [79qu] i [79qp]
+[O3] [%370] [%370] [uf]
+[4ig] [68qig] [3uf] [%70uf]
+[6ep] [680ts] [ep] 1 [680e]
+[4i] [68qi] [3u] u [%70]
+[6e] [1680] [30] [680euf]
+[4ig] [68qig] [3uf] [%70uf]
+[6ep] [680ts] [ep] 1 [680e]
+[4t] [68qy] [3r] [%70t]
+[680e] [380e] [680e]
+[^J] l z [E9qz] J [6j] k L [*L0e] j
+[9c] z c [9qez] j z [4j] g j [9qez] d g
+[^J] l z [E9qc] z J [6f] j L [*0ex]
+[29z] [49qej] [6ez] [9qey] j
+[4gj] [hk] [jl] [68qhk] [gj] [H3f] [Gj] [Hk] [%H70k] [Hf]
+[6lx] [jl] [lx] [680jl] [fj] [jl] [1fj] [sf] [fj] [680ps] j
+[4gj] [hk] [jl] [68qlx] [jl] [gj] [3af] [Hf] [Hk] [%70kx]
+[680efj] [380esf] [680eps]
+[8u] [80wi] [8u] [80wi]
+[7o] [79wp] o 7 [79wi]
+[6tu] [680yi] [6tu] [680ey] [Wt]
+4 [%8q] 4 [%8q] [@t]
+[2y] [Q69u] [2y] [Q69wu]
+[Wi] [Eo] [^9q] [Wi] [^9qu]
+y u [79q] [7i] [79qp] O
+3 [%370] [%370]
+[4ig] [68qig] [3uf] [%70uf]
+[6ep] [680ts] [ep] 1 [680e]
+[4i] i [68q] [3u] [%70u]
+[6e] [1680] [30] [680euf]
+[4ig] [68qoh] [3uf] [%70uf]
+[6ep] [680ts] [1ep] [680e]
+[4t] [68qy] [3r] [%70t]
+[680e] [380e] [680e]
+[4ig] [68qig] [3uf] [%70uf]
+[6ep] [680ts] [1ep] [680e]
+[4i] [68qi] [3u] [%70u]
+[6e] [680] 6 [680]
+[4ig] [68qig] [3uf] [%70uf]
+[6ep] [680ts] [ep] 1 [680ep]
+[4ts] [68q] [4yd] [68q]
+[3ra] [%70] [3ts] [%70]
+[680ep] [380e] [680e]
+[4g] h j [68qj] g [3f] G H [%H70] f
+[6l] j l [680j] f j [1f] s f [680j] p s
+[4g] h j [68ql] j g [3a] f H [%70k]
+[6j] [1680f] [30j] [680e] j
+[4gj] [hk] [jl] [68qhk] [gj] [H3f] [Gj] [Hk] [%H70k] [Hf]
+[6lx] [jl] [lx] [680jl] [fj] [jl] [1fj] [sf] [fj] [680ps] j
+[4gj] [hk] [jl] [68qlx] [jl] [gj] [3af] [Hf] [Hk] [%70kx]
+[680efj] [380esf] [680eps]</div>
+    </div>
+</body>
+</html>

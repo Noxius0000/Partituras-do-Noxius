@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>Fur Elise</title>
+
+    <style>
+#partitura {
+    background: #2e3042;               
+    padding: 20px;                      
+    border-radius: 12px;                 
+    box-shadow: 0 0 15px rgba(0,0,0,0.35); 
+    width: fit-content;                  
+    margin: 20px auto;               
+    font-size: 18px;                    
+    line-height: 28px;                 
+    color: white;
+}
+
+        body {
+            background-color: #2A2D3A; /* COR DO FUNDO */
+            color: white;              /* cor do texto */
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        #container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        #partitura {
+            white-space: pre-wrap; /* mantém quebras e espaçamento */
+            font-size: 22px;
+            line-height: 32px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #0970ed;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+    <script>
+        function copiarTexto() {
+            let texto = document.getElementById("partitura").innerText;
+            navigator.clipboard.writeText(texto).then(() => {
+            });
+        }
+    </script>
+
+</head>
+<style>
+    .music-image-box {
+        position: absolute;
+        top: 140px;
+        right: 80px;
+        z-index: 10;
+    }
+
+    .music-image-box img {
+        width: 260px;      /* diminui a imagem */
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+</style>
+
+
+<body>
+    <button onclick="window.location.href='../index.html'" class="voltar">
+     Voltar
+</button>
+
+    <div id="container">
+        <h1>Fur Elise</h1>
+
+        <!-- BOTÃO DE COPIAR -->
+        <button onclick="copiarTexto()">Copiar texto</button>
+
+        <!-- SUA PARTITURA AQUI -->
+        <div id="partitura">f D f D f a d s [p6] 0 etup [3a] 0 u O a [6s] 0 e u f D f D f a d s [p6] 0 etup [3a] 0 W u s a [6p] 0 etup [3a] 0 W u s a [6p] 0 e a s d [8f] w t o g f [5d] w r i f d [6s] 0 e u d s [3a] 0 u u f u f f x D f D f D f D f D f a d s [p6] 0 etup [3a] 0 W u s a [6p]
+        </div>
+    </div>
+</body>
+</html>

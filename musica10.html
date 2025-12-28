@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    
+    <meta charset="UTF-8">
+    <title>A Cruel Angel's Thesis - Evangelion</title>
+
+    <style>
+#partitura {
+    background: #2e3042;               
+    padding: 20px;                      
+    border-radius: 12px;                 
+    box-shadow: 0 0 15px rgba(0,0,0,0.35); 
+    width: fit-content;                  
+    margin: 20px auto;               
+    font-size: 18px;                    
+    line-height: 28px;                 
+    color: white;
+}
+
+        body {
+            background-color: #2A2D3A; /* COR DO FUNDO */
+            color: white;              /* cor do texto */
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        #container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        #partitura {
+            white-space: pre-wrap; /* mantém quebras e espaçamento */
+            font-size: 22px;
+            line-height: 32px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #0970ed;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+    <script>
+        function copiarTexto() {
+            let texto = document.getElementById("partitura").innerText;
+            navigator.clipboard.writeText(texto).then(() => {
+            });
+        }
+    </script>
+
+</head>
+<style>
+    .music-image-box {
+        position: absolute;
+        top: 140px;
+        right: 80px;
+        z-index: 10;
+    }
+
+    .music-image-box img {
+        width: 260px;      /* diminui a imagem */
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+</style>
+
+
+<body>
+    <button onclick="window.location.href='../index.html'" class="voltar">
+     Voltar
+</button>
+
+    <div id="container">
+        <h1>A Cruel Angel's Thesis - Evangelion</h1>
+
+        <!-- BOTÃO DE COPIAR -->
+        <button onclick="copiarTexto()">Copiar texto</button>
+
+        <!-- SUA PARTITURA AQUI -->
+        <div id="partitura">[60e] t [69y] t y
+[579wy] y o i [80tu] y u
+[60eu] o [9qep] u y
+[79wro] o u o [0etuo] p
+e [60e] t 6
+[69y] t [6y] [579wy] y o [5i]
+[80tu] y u 8 [60eu] o 6
+[9qep] u [9y] [5ro] o u [5o]
+[6etuo] p 5 [18] t w w
+1 8 [1t] [5t] y w
+[5w] w [680u] i u
+[570y] t y [6u] 8 i u
+e 8 4 e r [5t] 7 t 9 [7r]
+[5r] t y [6i] 6 u y
+t 6 u [29u] y T
+y e e 3 6 [5r]
+[29r] 5 [18] t w w
+1 8 [1t] [5t] y w
+[5w] w [680u] i u
+[570y] t y [6u] 8 i u
+e 8 4 e r [5t] 7 t 9 [7r]
+[5r] t y [6i] 6 u y
+t 6 u [2u] 9 y 2 [T9]
+[29y] [29] u [29] [29i] [36eu] 3 [35w] 3
+[36e] 3 [37r] 3 [40qet] [4q] t [4q] [4qr]
+[4qt] [4q] t [4q] [4qr] [3wry] 0 y 3 [0t]
+[60wr] 6 e 6 [6r] [2qet] 9 t 2 [9r]
+[5qwey] [5w] r [5w] [5we] [E5wy] 5 [9tu] *
+[8yi] 8 [5uo] 4 [2qet] 9 [et] 2 [9wr]
+[29qet] [29] [et] [29] [29wr] [3wry] 0 [ry] 3 [0et]
+[60wr] 6 [et] 6 [6ry] [5etu] w [yi] 5 [wtu]
+[5wry] [5w] [et] [5w] [5wry] [20wru]
+[30wru] [I30ey] [O30ru] [60qe] 6 [6et] 6
+[69ry] [et] [6ry] [579wy] [5y] [5yo] [5i]
+[80tu] y u 8 [60etu] 6 [6uo] 6
+[9qeip] u [9y] [57wr] r r [7t]
+[8wry] t t 7 [60qe] 6 [6et] 6
+[69ry] [et] [6ry] [579wy] [5y] [5yo] [5i]
+[80tu] y u 8 [60eu] o 6
+[9qep] u [9y] [5ro] [5o] [5u] [5o]
+[6etuo] p [60qe] 6 [6et] 6
+[69ry] [et] [6ry] [579wry] [5ry] [5ryo] [5i]
+[80tu] y u 8 [60etu] 6 [6uo] 6
+[9qeip] [tu] [9ry] [35ruo] [3uo] [3tu] [35uo]
+[36etuo] [6p]</div>
+    </div>
+</body>
+</html>

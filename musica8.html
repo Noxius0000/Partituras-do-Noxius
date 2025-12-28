@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gravity Falls (Intro)</title>
+
+    <style>
+        #partitura {
+    background: #2e3042;               
+    padding: 20px;                      
+    border-radius: 12px;                 
+    box-shadow: 0 0 15px rgba(0,0,0,0.35); 
+    width: fit-content;                  
+    margin: 20px auto;               
+    font-size: 18px;                    
+    line-height: 28px;                 
+    color: white;
+}
+
+        body {
+            background-color: #2A2D3A; /* COR DO FUNDO */
+            color: white;              /* cor do texto */
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        #container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        #partitura {
+            white-space: pre-wrap; /* mantém quebras e espaçamento */
+            font-size: 22px;
+            line-height: 32px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #0970ed;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+    <script>
+        function copiarTexto() {
+            let texto = document.getElementById("partitura").innerText;
+            navigator.clipboard.writeText(texto).then(() => {
+            });
+        }
+    </script>
+
+</head>
+
+<body>
+    <button onclick="window.location.href='../index.html'" class="voltar">
+     Voltar
+</button>
+
+    <div id="container">
+        <h1>Gravity Falls (Intro)</h1>
+
+        <!-- BOTÃO DE COPIAR -->
+        <button onclick="copiarTexto()">Copiar texto</button>
+
+        <!-- SUA PARTITURA AQUI -->
+        <div id="partitura">[wh] d a d h d a d
+[G7r] D a D G D a D [G7r] D a D [G7r] k
+[uf] 7 0 7 w 0 [IG7] 0 [oah] 7 w 7 w 0 7 0
+[adk] 9 w [9pj] r w [9ak] w [yd] 9 w 9 r w 9 w
+[8uf] w t w u t [IGw] t [8oh] w t w [Gu] t w t
+[9pdj] e y e [Iak] y e 9 [9pj] Q r Q [Yoh] r Q 7
+7 [0oh] 7 [oh] 7 [0oh] 7 [ak] 7 [0ak] 7 [pj] 7 [oh] 7
+9 [wak] 9 [ak] 9 [wak] 9 [pj] 9 [wak] 9 [pj] 9 [woh] 9
+8 w [toh] w [8oh] w [toh] w [8ak] w [tak] w [8pj] w [toh] w
+9 e [yak] e [9ak] e [8ak] e 7 Q [DZr] Q [DZ7] Q [DZr] Q
+7 [0oh] 7 [oh] 7 [oh] 7 [ak] 9 [wak] 9 [pj] 9 [woh] 9
+8 w [tsl] w [8sl] w [tsl] w
+[9pj] e y e [9dz] e y e
+[D7ak] Q r Q [DGZ7] Q r
+[0ruah] [6p]
+    </div>
+</body>
+</html>
